@@ -55,18 +55,31 @@ Un adhérent loisir se met d’accord à l’oral avec un animateur pour avoir l
 **Séance 2**  
 **STR - MCD**  
 **Rédigez 8 à 12 règles de gestion précises**  
-1 Compte. Chaque membre du club possède un compte personnel. On enregistre : nom, prénom, adresse e-mail (unique), mot de passe, numéro de licence et date de fin de validité de la licence. Un compte est obligatoire pour réserver.  
+1 Compte. Chaque membre du club possède un compte personnel. On enregistre : nom, prénom, adresse e-mail (unique), mot de passe, numéro de licence et date de fin de validité de la licence. Un compte est obligatoire pour réserver.
+  
 2 Catégorie. Chaque membre est soit loisir, soit compétiteur. Il n'a qu'une seule catégorie à la fois.  
-3 Rôle. Chaque compte a un seul rôle : adhérent, animateur, secrétaire ou comité. Seuls l'animateur, la secrétaire et le comité peuvent voir et gérer les réservations de tous les membres.  
+
+3 Rôle. Chaque compte a un seul rôle : adhérent, animateur, secrétaire ou comité. Seuls l'animateur, la secrétaire et le comité peuvent voir et gérer les réservations de tous les membres.
+  
 4 Licence valide. Un membre ne peut réserver un poste ou louer une arme que si sa licence est encore valide à la date du créneau.  
-5 Postes de tir. Le club possède 16 postes de tir, numérotés de 1 à 16. Chaque poste a un type : loisir (15 postes, cible carton) ou électronique (1 poste).  
+
+5 Postes de tir. Le club possède 16 postes de tir, numérotés de 1 à 16. Chaque poste a un type : loisir (15 postes, cible carton) ou électronique (1 poste). 
+
 6 Créneau et réservation. Un créneau dure 1 heure. Il est défini par une date et une heure de début, pendant les heures d'ouverture du club. Une réservation concerne un membre, un poste et un créneau. Un membre peut faire plusieurs réservations, par exemple un compétiteur qui réserve des créneaux réguliers.  
+
 7 Pas de double réservation. Un poste ne peut être réservé qu'une seule fois sur un même créneau.  
+
 8 Priorité sur la cible électronique. Un compétiteur peut réserver la cible électronique jusqu'à 30 jours à l'avance. Un adhérent loisir ne peut la réserver qu'à partir de 48 heures avant le créneau, si elle est encore libre.  
+
 9 Modifier ou annuler. Le membre, ou le personnel, peut modifier une réservation (changer de poste ou de créneau) ou l'annuler, jusqu'au début du créneau. On enregistre la date à laquelle la réservation a été faite.  
+
 10 Location d'armes. Une arme du club se loue uniquement sur place, par un membre, pour un créneau où il a une réservation. Une arme ne peut être louée qu'à un seul membre sur un même créneau. On note l'heure de sortie et l'heure de retour de l'arme. L'heure de retour reste vide tant que l'arme n'est pas rendue. L'historique des locations est conservé.  
+
 11 Stock de la boutique. Un produit (munitions ou cibles) a un libellé, un type, un prix de vente, une quantité en stock et un seuil d'alerte. Chaque entrée de stock (date, quantité) concerne un seul produit et augmente le stock. Une alerte s'affiche quand la quantité en stock passe sous le seuil.  
+
 12 Vente. Une vente se fait uniquement au club, à un seul membre, à une date donnée. Elle contient un ou plusieurs produits. Pour chacun, on note la quantité vendue et le prix unitaire au moment de la vente, car le prix peut changer ensuite. Une vente diminue le stock.  
+
+
 **2. Identifiez les associations et justifiez chaque cardinalité**  
 **Associations du projet STR**  
   
