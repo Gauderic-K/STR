@@ -54,7 +54,8 @@ Un adhérent loisir se met d’accord à l’oral avec un animateur pour avoir l
    
 **Séance 2**  
 **STR - MCD**  
-**Rédigez 8 à 12 règles de gestion précises**  
+**Rédigez 8 à 12 règles de gestion précises**
+  
 1 Compte. Chaque membre du club possède un compte personnel. On enregistre : nom, prénom, adresse e-mail (unique), mot de passe, numéro de licence et date de fin de validité de la licence. Un compte est obligatoire pour réserver.
   
 2 Catégorie. Chaque membre est soit loisir, soit compétiteur. Il n'a qu'une seule catégorie à la fois.  
